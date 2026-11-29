@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Ponjat Chotibal_ |
+| **Nickname** | _Tor_ |
+| **Student ID** | _692115031_ |
 | **Section** | 701 |
 
 ## How to run
