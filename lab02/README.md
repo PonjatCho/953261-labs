@@ -18,12 +18,12 @@ npm start        # Part D — the daily report
 
 ## My own function (Part D)
 
-_Name of your function, what it returns, and which array methods it uses._
+_`cheapDrinks(menu, maxPrice)` returns formatted menu lines (`menuLine`) for available drinks up to `maxPrice`, sorted lowest to highest price using `filter`, `sort`, and `map` without changing `menu`._
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: when would you use map, filter, find and reduce?_
+_I use `map` to transform items, `filter` to keep matching ones, `find` to get the first match, and `reduce` to combine values into a single result without mutating original data._
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+_Yes, I used Gemini to explain errors, review code._
