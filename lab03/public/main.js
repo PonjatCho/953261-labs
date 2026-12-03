@@ -47,7 +47,7 @@ async function start() {
 //   Extra: move the "active" class to the clicked button.
 buttons.forEach((button) => {
   button.addEventListener("click", () => {
-    button.forEach((btn) => btn.classList.remove("active"));
+    buttons.forEach((btn) => btn.classList.remove("active"));
     button.classList.add("active");
     showMenu(button.dataset.category);
   });
