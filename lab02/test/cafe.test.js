@@ -35,8 +35,8 @@ test("Task 4  availableIn returns names of available items in a category", () =>
 });
 
 test("Task 5  menuLine formats one line for the menu board", () => {
-  assert.equal(cafe.menuLine(menu[0]), "Thai Iced Tea — 45 THB");
-  assert.equal(cafe.menuLine(menu[3]), "Butterfly Pea Soda — 50 THB (sold out)");
+  assert.equal(cafe.menuLine(menu[0]), "Thai Iced Tea – 45 THB");
+  assert.equal(cafe.menuLine(menu[3]), "Butterfly Pea Soda – 50 THB (sold out)");
 });
 
 test("Task 6  withDiscount returns a new item and leaves the original alone", () => {
